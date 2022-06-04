@@ -12,17 +12,17 @@
 
 #### Function
 
-- [`decrypt(data, passphrase, times?)`](./api_function_decrypt#decryptdata-passpharse-times)
-- [`decryptMultipleLine(data, passphrase, times?)`](./api_function_decryptMultipleLine#decryptMultipleLinedata-passpharse-times)
-- [`encrypt(data, passphrase, times?)`](./api_function_encrypt#encryptdata-passpharse-times)
-- [`encryptMultipleLine(data, passphrase, times?)`](./api_function_encryptMultipleLine#encryptMultipleLinedata-passpharse-times)
+- [`decrypt(data, passphrase, times?)`](./api_function_decrypt#decryptdata-passphrase-times)
+- [`decryptMultipleLine(data, passphrase, times?)`](./api_function_decryptMultipleLine#decryptMultipleLinedata-passphrase-times)
+- [`encrypt(data, passphrase, times?)`](./api_function_encrypt#encryptdata-passphrase-times)
+- [`encryptMultipleLine(data, passphrase, times?)`](./api_function_encryptMultipleLine#encryptMultipleLinedata-passphrase-times)
 
 #### Function Alias
 
-- [`decryptML(data, passphrase, times?)`](./api_function_decryptMultipleLine#decryptMultipleLinedata-passpharse-times)
-- [`decryptMultiLine(data, passphrase, times?)`](./api_function_decryptMultipleLine#decryptMultipleLinedata-passpharse-times)
-- [`encryptML(data, passphrase, times?)`](./api_function_encryptMultipleLine#encryptMultipleLinedata-passpharse-times)
-- [`encryptMultiLine(data, passphrase, times?)`](./api_function_encryptMultipleLine#encryptMultipleLinedata-passpharse-times)
+- [`decryptML(data, passphrase, times?)`](./api_function_decryptMultipleLine#decryptMultipleLinedata-passphrase-times)
+- [`decryptMultiLine(data, passphrase, times?)`](./api_function_decryptMultipleLine#decryptMultipleLinedata-passphrase-times)
+- [`encryptML(data, passphrase, times?)`](./api_function_encryptMultipleLine#encryptMultipleLinedata-passphrase-times)
+- [`encryptMultiLine(data, passphrase, times?)`](./api_function_encryptMultipleLine#encryptMultipleLinedata-passphrase-times)
 
 
 #### Value (Constant & Variable)

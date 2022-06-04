@@ -6,7 +6,7 @@
 ### Description
 
 ```ts
-new SymmetricCryptor(passpharse: string): SymmetricCryptor
+new SymmetricCryptor(passphrase: string): SymmetricCryptor
   .decrypt(data: string, times?: number): string
   .decryptMultipleLine(data: string, times?: number): string
   .encrypt(data: string, times?: number): string
@@ -19,7 +19,7 @@ A password based cryptor.
 
 #### `@constructor`
 
-- **`passpharse`:** `<string>` Passphrase that need to crypto data; Must be at least 4 characters.
+- **`passphrase`:** `<string>` Passphrase that need to crypto data; Must be at least 4 characters.
 - **Return:** `<SymmetricCryptor>`
 
 #### `decrypt`

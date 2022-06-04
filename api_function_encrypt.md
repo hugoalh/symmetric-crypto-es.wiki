@@ -17,7 +17,7 @@ Encrypt data.
 
 `<string>` Data that need to symmetric encrypt.
 
-#### `passpharse`
+#### `passphrase`
 
 `<string>` Passphrase that need to encrypt data; Must be at least 4 characters.
 

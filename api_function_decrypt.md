@@ -17,7 +17,7 @@ Decrypt data.
 
 `<string>` Data that need to symmetric decrypt.
 
-#### `passpharse`
+#### `passphrase`
 
 `<string>` Passphrase that need to decrypt data; Must be at least 4 characters.
 
