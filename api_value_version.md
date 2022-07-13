@@ -1,7 +1,9 @@
 ## `version`
 
+> **❌ Removed:** This is officially removed, will throw error in the latest version.
+
 - **Type:** Value (Constant)
-- **In Version:** >= v1.3.0
+- **In Version:** v1.3.X
 - **Alias:**
   - `v`
   - `ver`
@@ -18,7 +20,7 @@ version: number
 
 | **#** | **Version** |
 |:-:|:--|
-| 2 | >= v1.3.0 |
+| 2 | v1.3.X |
 
 ### Example
 

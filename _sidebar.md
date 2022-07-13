@@ -27,9 +27,9 @@
 
 #### Value (Constant & Variable)
 
-- [`version`](./api_value_version#version)
+- [`version` ❌](./api_value_version#version)
 
 #### Value (Constant & Variable) Alias
 
-- [`v`](./api_value_version#version)
-- [`ver`](./api_value_version#version)
+- [`v` ❌](./api_value_version#version)
+- [`ver` ❌](./api_value_version#version)
