@@ -2,8 +2,12 @@
 
 ### Install
 
-- NodeJS >= v14.15.0
-- NPM >= v6.14.8
+- **(>= v1.4.1)**
+  - NodeJS >= v10.13.0
+  - NPM >= v6.4.1
+- **(v1.3.0 \~ v1.4.0)**
+  - NodeJS >= v14.15.0
+  - NPM >= v6.14.8
 
 ```sh
 npm install @hugoalh/symmetric-crypto
