@@ -6,7 +6,7 @@
 ### Description
 
 ```ts
-encrypt(data: string, passphrase: string, times?: number)
+encrypt(data: string, passphrase: string, times?: number): string
 ```
 
 Encrypt data.

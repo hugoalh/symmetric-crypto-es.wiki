@@ -9,7 +9,7 @@
 ### Description
 
 ```ts
-decryptMultipleLine(data: string, passphrase: string, times?: number)
+decryptMultipleLine(data: string, passphrase: string, times?: number): string
 ```
 
 Decrypt data.

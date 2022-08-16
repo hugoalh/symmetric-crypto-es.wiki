@@ -6,7 +6,7 @@
 ### Description
 
 ```ts
-decrypt(data: string, passphrase: string, times?: number)
+decrypt(data: string, passphrase: string, times?: number): string
 ```
 
 Decrypt data.

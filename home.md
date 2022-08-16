@@ -20,4 +20,4 @@ Symmetric Crypto (NodeJS) is a NodeJS module to provide an easier symmetric cryp
 
 ### Contribute
 
-To report documentation issues, please [open an issue in here](https://github.com/hugoalh-studio/symmetric-crypto-nodejs/issues?q=label%3A%22Type%2FDocumentation+%F0%9F%93%9A%22).
+To report documentation issues, please [create an issue in here](https://github.com/hugoalh-studio/symmetric-crypto-nodejs/issues?q=label%3A%22Type%2FDocumentation+%F0%9F%93%9A%22).
