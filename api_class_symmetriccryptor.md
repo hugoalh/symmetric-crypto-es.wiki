@@ -6,7 +6,8 @@
 ### Description
 
 ```ts
-new SymmetricCryptor(passphrase: string): SymmetricCryptor
+SymmetricCryptor
+  @constructor(passphrase: string): SymmetricCryptor
   .decrypt(data: string, times: number = 1): string
   .decryptMultipleLine(data: string, times: number = 1): string
   .encrypt(data: string, times: number = 1): string
