@@ -2,7 +2,8 @@
 
 ### Install
 
-- **(>= v1.5.X)**
+- **(v2.X.X)** NodeJS ^ v12.20.0 || ^ v14.15.0 || >= v16.13.0
+- **(^ v1.5.0)**
   - NodeJS >= v12.13.0
   - NPM >= v6.12.0
 - **(v1.3.X \~ v1.4.X)**
@@ -13,13 +14,17 @@
 npm install @hugoalh/symmetric-crypto
 ```
 
-### Use In CommonJS
+### Use
+
+#### CommonJS
+
+**(v1.X.X)**
 
 ```js
 const symmetricCrypto = require("@hugoalh/symmetric-crypto");
 ```
 
-### Use In ModuleJS
+#### ModuleJS
 
 ```js
 /* Either */

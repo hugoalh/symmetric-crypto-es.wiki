@@ -9,7 +9,7 @@
 ### Description
 
 ```ts
-encryptMultipleLine(data: string, passphrase: string, times?: number): string
+encryptMultipleLine(data: string, passphrase: string, times: number = 1): string
 ```
 
 Encrypt data.
@@ -24,7 +24,7 @@ Encrypt data.
 
 `<string>` Passphrase that need to encrypt data; Must be at least 4 characters.
 
-#### `time`
+#### `times`
 
 **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
 

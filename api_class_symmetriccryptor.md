@@ -7,10 +7,10 @@
 
 ```ts
 new SymmetricCryptor(passphrase: string): SymmetricCryptor
-  .decrypt(data: string, times?: number): string
-  .decryptMultipleLine(data: string, times?: number): string
-  .encrypt(data: string, times?: number): string
-  .encryptMultipleLine(data: string, times?: number): string
+  .decrypt(data: string, times: number = 1): string
+  .decryptMultipleLine(data: string, times: number = 1): string
+  .encrypt(data: string, times: number = 1): string
+  .encryptMultipleLine(data: string, times: number = 1): string
 ```
 
 A password based cryptor.
@@ -27,7 +27,7 @@ A password based cryptor.
 Decrypt data.
 
 - **`data`:** `<string>` Data that need to symmetric decrypt.
-- **`time`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
+- **`times`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
 - **Return:** `<string>` A decrypted data.
 
 #### `decryptMultipleLine`
@@ -35,7 +35,7 @@ Decrypt data.
 Decrypt data.
 
 - **`data`:** `<string>` Data that need to symmetric decrypt.
-- **`time`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
+- **`times`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
 - **Return:** `<string>` A decrypted data.
 
 #### `encrypt`
@@ -43,7 +43,7 @@ Decrypt data.
 Encrypt data.
 
 - **`data`:** `<string>` Data that need to symmetric encrypt.
-- **`time`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
+- **`times`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
 - **Return:** `<string>` An encrypted data.
 
 #### `encryptMultipleLine`
@@ -51,7 +51,7 @@ Encrypt data.
 Encrypt data.
 
 - **`data`:** `<string>` Data that need to symmetric encrypt.
-- **`time`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
+- **`times`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
 - **Return:** `<string>` An encrypted data.
 
 ### Example

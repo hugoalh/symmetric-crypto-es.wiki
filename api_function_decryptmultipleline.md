@@ -9,7 +9,7 @@
 ### Description
 
 ```ts
-decryptMultipleLine(data: string, passphrase: string, times?: number): string
+decryptMultipleLine(data: string, passphrase: string, times: number = 1): string
 ```
 
 Decrypt data.
@@ -24,7 +24,7 @@ Decrypt data.
 
 `<string>` Passphrase that need to decrypt data; Must be at least 4 characters.
 
-#### `time`
+#### `times`
 
 **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
 
