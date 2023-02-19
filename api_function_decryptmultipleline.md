@@ -1,4 +1,4 @@
-## `decryptMultipleLine(data, passphrase, times?)`
+## `decryptMultipleLine`
 
 - **Type:** Function
 - **In Version:** >= v1.3.0
@@ -9,7 +9,7 @@
 ### Description
 
 ```ts
-decryptMultipleLine(data: string, passphrase: string, times: number = 1): string
+decryptMultipleLine(data: string, passphrase: string, times: number = 1): string;
 ```
 
 Decrypt data.

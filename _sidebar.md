@@ -2,34 +2,24 @@
 
 ### Guide
 
-- [Getting Started](./guide_getting-started#Getting-Started)
+- [Getting Started](./guide_getting-started)
 
 ### API
 
 #### Class
 
-- [`SymmetricCryptor`](./api_class_symmetriccryptor#SymmetricCryptor)
+- [`SymmetricCryptor`](./api_class_symmetriccryptor)
 
 #### Function
 
-- [`decrypt(data, passphrase, times?)`](./api_function_decrypt#decryptdata-passphrase-times)
-- [`decryptMultipleLine(data, passphrase, times?)`](./api_function_decryptMultipleLine#decryptMultipleLinedata-passphrase-times)
-- [`encrypt(data, passphrase, times?)`](./api_function_encrypt#encryptdata-passphrase-times)
-- [`encryptMultipleLine(data, passphrase, times?)`](./api_function_encryptMultipleLine#encryptMultipleLinedata-passphrase-times)
+- [`decrypt`](./api_function_decrypt)
+- [`decryptMultipleLine`](./api_function_decryptMultipleLine)
+- [`encrypt`](./api_function_encrypt)
+- [`encryptMultipleLine`](./api_function_encryptMultipleLine)
 
 #### Function Alias
 
-- [`decryptML(data, passphrase, times?)`](./api_function_decryptMultipleLine#decryptMultipleLinedata-passphrase-times)
-- [`decryptMultiLine(data, passphrase, times?)`](./api_function_decryptMultipleLine#decryptMultipleLinedata-passphrase-times)
-- [`encryptML(data, passphrase, times?)`](./api_function_encryptMultipleLine#encryptMultipleLinedata-passphrase-times)
-- [`encryptMultiLine(data, passphrase, times?)`](./api_function_encryptMultipleLine#encryptMultipleLinedata-passphrase-times)
-
-
-#### Value (Constant & Variable)
-
-- [`version` ❌](./api_value_version#version)
-
-#### Value (Constant & Variable) Alias
-
-- [`v` ❌](./api_value_version#version)
-- [`ver` ❌](./api_value_version#version)
+- [`decryptML`](./api_function_decryptMultipleLine)
+- [`decryptMultiLine`](./api_function_decryptMultipleLine)
+- [`encryptML`](./api_function_encryptMultipleLine)
+- [`encryptMultiLine`](./api_function_encryptMultipleLine)

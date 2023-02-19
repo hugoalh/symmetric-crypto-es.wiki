@@ -1,4 +1,4 @@
-## `encryptMultipleLine(data, passphrase, times?)`
+## `encryptMultipleLine`
 
 - **Type:** Function
 - **In Version:** >= v1.3.0
@@ -9,7 +9,7 @@
 ### Description
 
 ```ts
-encryptMultipleLine(data: string, passphrase: string, times: number = 1): string
+encryptMultipleLine(data: string, passphrase: string, times: number = 1): string;
 ```
 
 Encrypt data.

@@ -1,4 +1,4 @@
-## `encrypt(data, passphrase, times?)`
+## `encrypt`
 
 - **Type:** Function
 - **In Version:** >= v1.3.0
@@ -6,7 +6,7 @@
 ### Description
 
 ```ts
-encrypt(data: string, passphrase: string, times: number = 1): string
+encrypt(data: string, passphrase: string, times: number = 1): string;
 ```
 
 Encrypt data.

@@ -1,4 +1,4 @@
-## `decrypt(data, passphrase, times?)`
+## `decrypt`
 
 - **Type:** Function
 - **In Version:** >= v1.3.0
@@ -6,7 +6,7 @@
 ### Description
 
 ```ts
-decrypt(data: string, passphrase: string, times: number = 1): string
+decrypt(data: string, passphrase: string, times: number = 1): string;
 ```
 
 Decrypt data.
