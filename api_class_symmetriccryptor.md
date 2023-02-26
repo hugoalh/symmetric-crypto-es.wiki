@@ -7,10 +7,10 @@
 
 ```ts
 SymmetricCryptor(passphrase: string): SymmetricCryptor;
-SymmetricCryptor.decrypt(data: string, times: number = 1): string;
-SymmetricCryptor.decryptMultipleLine(data: string, times: number = 1): string;
-SymmetricCryptor.encrypt(data: string, times: number = 1): string;
-SymmetricCryptor.encryptMultipleLine(data: string, times: number = 1): string;
+  .decrypt(data: string, times: number = 1): string;
+  .decryptMultipleLine(data: string, times: number = 1): string;
+  .encrypt(data: string, times: number = 1): string;
+  .encryptMultipleLine(data: string, times: number = 1): string;
 ```
 
 A password based cryptor.
