@@ -2,7 +2,7 @@
 
 ### Guide
 
-- [Getting Started](./guide_getting-started)
+- [Getting Started](./guide_gettingstarted)
 
 ### API
 
@@ -13,13 +13,13 @@
 #### Function
 
 - [`decrypt`](./api_function_decrypt)
-- [`decryptMultipleLine`](./api_function_decryptMultipleLine)
+- [`decryptMultipleLine`](./api_function_decryptmultipleline)
 - [`encrypt`](./api_function_encrypt)
-- [`encryptMultipleLine`](./api_function_encryptMultipleLine)
+- [`encryptMultipleLine`](./api_function_encryptmultipleline)
 
 #### Function Alias
 
-- [`decryptML`](./api_function_decryptMultipleLine)
-- [`decryptMultiLine`](./api_function_decryptMultipleLine)
-- [`encryptML`](./api_function_encryptMultipleLine)
-- [`encryptMultiLine`](./api_function_encryptMultipleLine)
+- [`decryptML`](./api_function_decryptmultipleline)
+- [`decryptMultiLine`](./api_function_decryptmultipleline)
+- [`encryptML`](./api_function_encryptmultipleline)
+- [`encryptMultiLine`](./api_function_encryptmultipleline)
