@@ -13,6 +13,5 @@ npm install @hugoalh/symmetric-crypto
 ```js
 /* Either */
 import * as symmetricCrypto from "@hugoalh/symmetric-crypto";// All
-import symmetricCrypto from "@hugoalh/symmetric-crypto";// All
 import { ... } from "@hugoalh/symmetric-crypto";// Part / Tree-shake
 ```
