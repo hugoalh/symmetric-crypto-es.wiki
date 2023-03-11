@@ -35,7 +35,7 @@ Encrypt data.
 ### Example
 
 ```js
-symmetricCrypto.decryptMultipleLine("Hello, world!\nFoo.\nBar.", "githubnode");
+decryptMultipleLine("Hello, world!\nFoo.\nBar.", "githubnode");
 /*=>
 `LO1uspz3yPXlbDdi20Xk5kYPc06kZO3h0SH6mN+gCI/+xTRpeanWPNat17ufGpxE
 NdLVDbUWDAeBK1MdXoO4rIbpBbwiCyaPU0ut8HOCCLXnidGM9EEbevuL8EGjQVSS

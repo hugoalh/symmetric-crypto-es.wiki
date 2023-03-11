@@ -32,6 +32,6 @@ Decrypt data.
 ### Example
 
 ```js
-symmetricCrypto.decrypt("TIdMOTTeor6q79ilfKkcInvWqQ/U4UUK5oXRSXxWhTbNpL88i/QDly9NFCt1d6JwkDWJ0nkLGKwsWbcA6tM2yg==", "githubnode");
+decrypt("TIdMOTTeor6q79ilfKkcInvWqQ/U4UUK5oXRSXxWhTbNpL88i/QDly9NFCt1d6JwkDWJ0nkLGKwsWbcA6tM2yg==", "githubnode");
 //=> "Hello, world!\nFoo.\nBar."
 ```

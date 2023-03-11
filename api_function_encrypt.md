@@ -32,6 +32,6 @@ Encrypt data.
 ### Example
 
 ```js
-symmetricCrypto.encrypt("Hello, world!\nFoo.\nBar.", "githubnode");
+encrypt("Hello, world!\nFoo.\nBar.", "githubnode");
 //=> "TIdMOTTeor6q79ilfKkcInvWqQ/U4UUK5oXRSXxWhTbNpL88i/QDly9NFCt1d6JwkDWJ0nkLGKwsWbcA6tM2yg=="
 ```
