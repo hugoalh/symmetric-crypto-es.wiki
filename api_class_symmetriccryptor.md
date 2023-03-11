@@ -57,10 +57,10 @@ Encrypt data.
 ### Example
 
 ```js
-let Cryptor = new SymmetricCryptor("githubnode");
+let cryptor = new SymmetricCryptor("githubnode");
 let data = "Hello, world!\nFoo.\nBar.";
-let firstEncrypted = Cryptor.encrypt(data);
-let secondEncrypted = Cryptor.encryptMultipleLine(data);
+let firstEncrypted = cryptor.encrypt(data);
+let secondEncrypted = cryptor.encryptMultipleLine(data);
 console.log(firstEncrypted);
 // "TIdMOTTeor6q79ilfKkcInvWqQ/U4UUK5oXRSXxWhTbNpL88i/QDly9NFCt1d6JwkDWJ0nkLGKwsWbcA6tM2yg=="
 
@@ -71,8 +71,8 @@ NdLVDbUWDAeBK1MdXoO4rIbpBbwiCyaPU0ut8HOCCLXnidGM9EEbevuL8EGjQVSS
 nh3fuCzHOXWhtBLHuIZyiz5n9/Om0uPZdHdEikei8ydjnpaVLaCT2p78Uamxc3m1`
 */
 
-let firstDecrypted = Cryptor.decrypt(firstEncrypted);
-let secondDecrypted = Cryptor.decryptMultipleLine(secondEncrypted);
+let firstDecrypted = cryptor.decrypt(firstEncrypted);
+let secondDecrypted = cryptor.decryptMultipleLine(secondEncrypted);
 console.log(firstDecrypted);
 // "Hello, world!\nFoo.\nBar."
 
