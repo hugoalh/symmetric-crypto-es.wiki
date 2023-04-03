@@ -15,15 +15,15 @@ Encrypt data.
 
 #### `data`
 
-`<string>` Data that need to symmetric encrypt.
+`<string>` Data that need to symmetric decrypt.
 
 #### `passphrase`
 
-`<string>` Passphrase that need to encrypt data; Must be at least 4 characters.
+`<string>` Passphrase that need to crypto data; Must be at least 4 characters.
 
 #### `times`
 
-**\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
+**\[Optional\]** `<number = 1>` Crypto rotation; Must be a number (integer, positive and safe) and > 0.
 
 ### Return
 

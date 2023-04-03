@@ -6,53 +6,40 @@
 ### Description
 
 ```ts
-SymmetricCryptor(passphrase: string): SymmetricCryptor;
+new SymmetricCryptor(passphrase: string): SymmetricCryptor;
   .decrypt(data: string, times: number = 1): string;
   .decryptMultipleLine(data: string, times: number = 1): string;
   .encrypt(data: string, times: number = 1): string;
   .encryptMultipleLine(data: string, times: number = 1): string;
+
+SymmetricCryptor.decrypt(data: string, passphrase: string, times: number = 1): string;
+SymmetricCryptor.decryptMultipleLine(data: string, passphrase: string, times: number = 1): string;
+SymmetricCryptor.encrypt(data: string, passphrase: string, times: number = 1): string;
+SymmetricCryptor.encryptMultipleLine(data: string, passphrase: string, times: number = 1): string;
 ```
 
 A password based cryptor.
 
-### Method
+### Argument
 
-#### `@constructor`
+#### `data`
 
-- **`passphrase`:** `<string>` Passphrase that need to crypto data; Must be at least 4 characters.
-- **Return:** `<SymmetricCryptor>`
+`<string>` Data that need to symmetric decrypt.
 
-#### `decrypt`
+#### `passphrase`
 
-Decrypt data.
+`<string>` Passphrase that need to crypto data; Must be at least 4 characters.
 
-- **`data`:** `<string>` Data that need to symmetric decrypt.
-- **`times`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
-- **Return:** `<string>` A decrypted data.
+#### `times`
 
-#### `decryptMultipleLine`
+**\[Optional\]** `<number = 1>` Crypto rotation; Must be a number (integer, positive and safe) and > 0.
 
-Decrypt data.
+### Return
 
-- **`data`:** `<string>` Data that need to symmetric decrypt.
-- **`times`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
-- **Return:** `<string>` A decrypted data.
-
-#### `encrypt`
-
-Encrypt data.
-
-- **`data`:** `<string>` Data that need to symmetric encrypt.
-- **`times`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
-- **Return:** `<string>` An encrypted data.
-
-#### `encryptMultipleLine`
-
-Encrypt data.
-
-- **`data`:** `<string>` Data that need to symmetric encrypt.
-- **`times`:** **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number which finite, integer, positive, safe, and greater than 0.
-- **Return:** `<string>` An encrypted data.
+- **`decrypt`:** `<string>` A decrypted data.
+- **`decryptMultipleLine`:** `<string>` A decrypted data.
+- **`encrypt`:** `<string>` An encrypted data.
+- **`encryptMultipleLine`:** `<string>` An encrypted data.
 
 ### Example
 
