@@ -1,4 +1,4 @@
-## Target
+## Getting Started
 
 NodeJS ^ v12.20.0 || ^ v14.15.0 || >= v16.13.0
 
