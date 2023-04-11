@@ -2,7 +2,7 @@
 
 ### Guide
 
-- [Getting Started](./guide_gettingstarted)
+- [Target](./guide_target)
 
 ### API
 
