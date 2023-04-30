@@ -1,4 +1,4 @@
-## 👋 Welcome
+# 👋 Welcome
 
 Welcome to the official documentation for Symmetric Crypto (NodeJS)!
 

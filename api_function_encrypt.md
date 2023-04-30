@@ -1,9 +1,9 @@
-## `encrypt`
+# `encrypt`
 
 - **Type:** Function
 - **In Version:** >= v1.3.0
 
-### Description
+## Description
 
 ```ts
 encrypt(data: string, passphrase: string, times: number = 1): string;
@@ -11,25 +11,25 @@ encrypt(data: string, passphrase: string, times: number = 1): string;
 
 Encrypt data.
 
-### Argument
+## Argument
 
-#### `data`
+### `data`
 
 `<string>` Data that need to symmetric decrypt.
 
-#### `passphrase`
+### `passphrase`
 
 `<string>` Passphrase that need to crypto data; Must be at least 4 characters.
 
-#### `times`
+### `times`
 
 **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number (integer, positive and safe) and > 0.
 
-### Return
+## Return
 
 `<string>` An encrypted data.
 
-### Example
+## Example
 
 ```js
 encrypt("Hello, world!\nFoo.\nBar.", "githubnode");

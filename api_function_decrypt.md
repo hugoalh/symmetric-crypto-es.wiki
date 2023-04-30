@@ -1,9 +1,9 @@
-## `decrypt`
+# `decrypt`
 
 - **Type:** Function
 - **In Version:** >= v1.3.0
 
-### Description
+## Description
 
 ```ts
 decrypt(data: string, passphrase: string, times: number = 1): string;
@@ -11,25 +11,25 @@ decrypt(data: string, passphrase: string, times: number = 1): string;
 
 Decrypt data.
 
-### Argument
+## Argument
 
-#### `data`
+### `data`
 
 `<string>` Data that need to symmetric decrypt.
 
-#### `passphrase`
+### `passphrase`
 
 `<string>` Passphrase that need to crypto data; Must be at least 4 characters.
 
-#### `times`
+### `times`
 
 **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number (integer, positive and safe) and > 0.
 
-### Return
+## Return
 
 `<string>` A decrypted data.
 
-### Example
+## Example
 
 ```js
 decrypt("TIdMOTTeor6q79ilfKkcInvWqQ/U4UUK5oXRSXxWhTbNpL88i/QDly9NFCt1d6JwkDWJ0nkLGKwsWbcA6tM2yg==", "githubnode");

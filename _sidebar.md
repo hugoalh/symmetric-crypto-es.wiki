@@ -1,23 +1,23 @@
-## [Symmetric Crypto (NodeJS) Documentation](./)
+# [Symmetric Crypto (NodeJS) Documentation](./)
 
-### Guide
+## Guide
 
 - [Getting Started](./guide_gettingstarted)
 
-### API
+## API
 
-#### Class
+### Class
 
 - [`SymmetricCryptor`](./api_class_symmetriccryptor)
 
-#### Function
+### Function
 
 - [`decrypt`](./api_function_decrypt)
 - [`decryptMultipleLine`](./api_function_decryptmultipleline)
 - [`encrypt`](./api_function_encrypt)
 - [`encryptMultipleLine`](./api_function_encryptmultipleline)
 
-#### Function Alias
+### Function Alias
 
 - [`decryptML`](./api_function_decryptmultipleline)
 - [`decryptMultiLine`](./api_function_decryptmultipleline)

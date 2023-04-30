@@ -1,4 +1,4 @@
-## `decryptMultipleLine`
+# `decryptMultipleLine`
 
 - **Type:** Function
 - **In Version:** >= v1.3.0
@@ -6,7 +6,7 @@
   - `decryptML`
   - `decryptMultiLine`
 
-### Description
+## Description
 
 ```ts
 decryptMultipleLine(data: string, passphrase: string, times: number = 1): string;
@@ -14,25 +14,25 @@ decryptMultipleLine(data: string, passphrase: string, times: number = 1): string
 
 Decrypt data.
 
-### Argument
+## Argument
 
-#### `data`
+### `data`
 
 `<string>` Data that need to symmetric decrypt.
 
-#### `passphrase`
+### `passphrase`
 
 `<string>` Passphrase that need to crypto data; Must be at least 4 characters.
 
-#### `times`
+### `times`
 
 **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number (integer, positive and safe) and > 0.
 
-### Return
+## Return
 
 `<string>` A decrypted data.
 
-### Example
+## Example
 
 ```js
 decryptMultipleLine(

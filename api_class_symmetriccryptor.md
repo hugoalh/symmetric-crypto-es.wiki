@@ -1,9 +1,9 @@
-## `SymmetricCryptor`
+# `SymmetricCryptor`
 
 - **Type:** Class
 - **In Version:** >= v1.3.0
 
-### Description
+## Description
 
 ```ts
 new SymmetricCryptor(passphrase: string): SymmetricCryptor;
@@ -20,28 +20,28 @@ SymmetricCryptor.encryptMultipleLine(data: string, passphrase: string, times: nu
 
 A password based cryptor.
 
-### Argument
+## Argument
 
-#### `data`
+### `data`
 
 `<string>` Data that need to symmetric decrypt.
 
-#### `passphrase`
+### `passphrase`
 
 `<string>` Passphrase that need to crypto data; Must be at least 4 characters.
 
-#### `times`
+### `times`
 
 **\[Optional\]** `<number = 1>` Crypto rotation; Must be a number (integer, positive and safe) and > 0.
 
-### Return
+## Return
 
 - **`decrypt`:** `<string>` A decrypted data.
 - **`decryptMultipleLine`:** `<string>` A decrypted data.
 - **`encrypt`:** `<string>` An encrypted data.
 - **`encryptMultipleLine`:** `<string>` An encrypted data.
 
-### Example
+## Example
 
 ```js
 let cryptor = new SymmetricCryptor("githubnode");
