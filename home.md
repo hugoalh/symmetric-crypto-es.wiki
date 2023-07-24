@@ -4,7 +4,7 @@ Welcome to the official documentation for Symmetric Crypto (NodeJS)!
 
 Symmetric Crypto (NodeJS) is a NodeJS module to provide an easier symmetric crypto.
 
-> **⚠ Important:** This documentation is v2.0.0 based.
+> **⚠️ Important:** This documentation is v2.0.0 based.
 
 | **Legend** | **Description** |
 |:-:|:--|
